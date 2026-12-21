@@ -14,7 +14,13 @@ Authors:
 - Deepanraj Balakrishnan, Department of Mechanical Engineering, Prince Mohammad Bin Fahd University, Al-Khobar 31952,
   Saudi Arabia (ORCID [0000-0001-8986-6692](https://orcid.org/0000-0001-8986-6692))
 
-The same files are supplied with the article as Data S1.
+The same files are supplied with the article as Data S1. Archived at Zenodo: https://doi.org/10.5281/zenodo.25469826
+(version 1.0.0; all versions: https://doi.org/10.5281/zenodo.25469825).
+
+## How to cite
+
+Lakshmipathi AR, Balakrishnan D. Pulsating and intermittent coolant flow in liquid thermal management of batteries and
+electronics: systematic-review data and code [dataset]. Version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25469826
 
 ## Contents
 
