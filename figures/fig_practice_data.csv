@@ -1,0 +1,9 @@
+item,yes,no,not_applicable
+Mesh independence reported,66,15,9
+Grid convergence index reported,4,77,9
+Time-step independence reported,21,66,3
+Cycles to periodic state stated,19,22,49
+Conjugate heat transfer (solid modelled),55,25,10
+Temperature-dependent properties,9,81,0
+Validated against experiment,64,26,0
+Flow model stated (laminar or turbulent),73,6,11

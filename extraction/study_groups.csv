@@ -1,0 +1,13 @@
+rid,group,reason
+R0558,G-Kumavat,"same test section (acrylic minichannel 360 mm x 20 mm x 1.4 mm, heated foil wall), O'Shaughnessy group; experiment and its CFD companions"
+R0568,G-Kumavat,same minichannel as R0558 (CFD model of the rig)
+R0570,G-Kumavat,same minichannel as R0558 (Dh 2.62 mm)
+R0606,G-Kumavat,same minichannel as R0558 (Dh 2.62 mm)
+R0121,G-Kennedy,"same commercial 28-channel CPU heat sink rig, Persoons group"
+R0124,G-Kennedy,same heat sink rig as R0121
+R0615,G-Fukue5mm,"same computational model: 5 mm x 5 mm square minichannel with one 2.5 mm square rib, Fukue group"
+R0734,G-Fukue5mm,same model as R0615
+R0807,G-Fukue5mm,same model as R0615
+R0095,G-Zuo,"same pack and five-channel cold-plate model (channels 196 x 5 x 1 mm, 4C, 0.02 m/s, steady pumping energy 0.0693 J)"
+R0096,G-Zuo,same pack and cold-plate model as R0095
+R0097,G-Zuo,same pack and cold-plate model as R0095

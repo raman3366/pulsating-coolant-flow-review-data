@@ -1,0 +1,24 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Anantha Raman Lakshmipathi and Deepanraj Balakrishnan
+
+The following parts of this repository are licensed under the Creative Commons Attribution 4.0 International License:
+
+  - all data files (*.csv, *.md, *.js prompt and schema files) outside scripts/ and figures/scripts/
+  - the documentation (README.md)
+
+You are free to share (copy and redistribute the material in any medium or format) and adapt (remix, transform and
+build upon the material) for any purpose, even commercially, provided that you give appropriate credit, provide a link
+to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that
+suggests the licensor endorses you or your use. No additional restrictions: you may not apply legal terms or
+technological measures that legally restrict others from doing anything the license permits.
+
+This summary is not a substitute for the license. The full legal code is at
+https://creativecommons.org/licenses/by/4.0/legalcode and is the license text that applies.
+
+Credit: cite the dataset as given in CITATION.cff.
+
+Bibliographic details (titles, DOIs, years, author names) of the reviewed papers are factual metadata. Abstracts and
+full texts of the reviewed papers are not included.
+
+The code in scripts/ and figures/scripts/ is under the MIT License (LICENSE).

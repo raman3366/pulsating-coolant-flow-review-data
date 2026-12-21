@@ -1,0 +1,4 @@
+rid,final_decision,exclusion_code,reason
+R0568,include_synthesis,,"Rule 1: heated minichannel the paper presents for electronics cooling (application = channel); checker's FT3 was a borderline call"
+R0614,exclude,FT5,"Same study as R0131 (Bayomy PhD thesis; the free copy found for R0614 is byte-identical to R0131.pdf, md5 37cfb89d); values come from the thesis and are carried once under R0131; cite the journal version (R0614 JTSEA 2017 / IJHMT 2016) once its text is checked"
+R1023,exclude,FT9,"Checker: flow changes only as an induced blockage fault, not a periodic, reciprocating, pulsed or scheduled cooling flow (FT9 fits better than FT2)"

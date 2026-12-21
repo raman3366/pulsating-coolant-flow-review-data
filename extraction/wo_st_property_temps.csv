@@ -1,0 +1,10 @@
+rid,T_C,T_stated,src
+R0116,26.85,inlet temperature 300 K,extraction_values.csv: p.3 Sec. 2 (checker confirmed)
+R0122,22,inlet water temperature 295.15 K,extraction_values.csv: p.2 Sec. 3 (checker confirmed)
+R0127,20,inlet temperature 293.15 K,extraction_values.csv: p.2 Sec. 2.2 (checker confirmed)
+R0523,20,inlet temperature 293.15 K (simulation),extraction_values.csv: p.3 (checker confirmed)
+R0579,26.85,inlet 300 K,extraction_values.csv: p.3 (checker confirmed)
+R0693,20,inlet temperature 293.15 K,extraction_values.csv: p.2 Sec. 2.2 (checker confirmed)
+R0807,25,inlet temperature 298.15 K,extraction_values.csv: p.2 Sec. 3 (checker confirmed)
+R2512,10,coolant inlet temperature (experiment) 10 oC,extraction_values.csv: p.4 Sec. III (checker confirmed)
+R2926,26.85,inlet temperature 300 K,extraction_values.csv: p.3 (checker confirmed)

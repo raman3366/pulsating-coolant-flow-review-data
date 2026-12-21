@@ -1,0 +1,30 @@
+rid,point_id,field,value,reason
+R0436,,basis_code,equal_mean_flow,"Reversal between +U0 and -U0 with a near-square waveform: the paper states mean |u| = 0.9956 of the peak (p.5), so the one-way case at U0 has the same mean flow magnitude. Same code as the other square-wave reversal reports (R0101, R0132, R0431, R0446, R0471)."
+R0436,R0436-p2,baseline_code,steady_equal_mean,as above
+R0436,R0436-p3,baseline_code,steady_equal_mean,as above
+R0436,R0436-p4,baseline_code,steady_equal_mean,as above
+R0048,R0048-p1,usable,yes,"late check 20 Dec 2026 (late_point_checks.csv), seen again in the PDF: the pulse-only comparison is printed (Fig. 19 labels, p.15) and both values are in the text (p.16, p.17): nanofluid + PCM with constant flow 40.32 C, the same with pulsed flow 38.87 C. The first code used the confounded comparison with water-only cooling."
+R0048,R0048-p1,value,38.87 vs 40.32,as above
+R0048,R0048-p1,value_unit,degC,as above
+R0048,R0048-p1,baseline_code,steady_other,as above; the mean flow during pulsing is not stated
+R0048,R0048-p1,pp_value,,as above; the 5 % more pumping energy is against water-only cooling
+R0048,R0048-p1,pp_unit,,as above
+R0048,R0048-p1,note,Pulse-only comparison in the same nanofluid and PCM plate: Tmax 38.87 C (pulsed) vs 40.32 C (constant flow). With water: 39.24 vs 40.41 C (printed labels). Mean flow of the pulsed case not stated. SSRN preprint; no pulsed-flow validation.,as above
+R0506,R0506-p2,note,"Reversal intervals 1800, 1200 and 900 s (the 120 s in the Fig. 10 caption is a misprint; Fig. 11 prints 1200 s): cell Tmax curves converge as the interval shortens. One-way curves are drawn in Figs. 10-12 but no one-way value is given in text or labels, so the point stays unused.","late check 20 Dec 2026 (late_point_checks.csv), seen again in the PDF"
+R0462,R0462-p1,pp_value,-14.4,"late check 20 Dec 2026 (late_point_checks.csv), seen again in the PDF: the stated saving is against the serpentine plate without PCM, the coded temperature against the same plate with continuous flow. Same-plate value computed from the printed labels of Fig. 15(a), p.20: 1.01 against 1.18 J."
+R0462,R0462-p2,pp_value,-79,"late check 20 Dec 2026 (late_point_checks.csv), seen again in the PDF: the stated saving is against the serpentine plate without PCM, the coded temperature against the same plate with continuous flow. Same-plate value computed from the printed labels of Fig. 15(a), p.20: 1.65 against 7.84 J."
+R0462,R0462-p3,pp_value,-66.4,"late check 20 Dec 2026 (late_point_checks.csv), seen again in the PDF: the stated saving is against the serpentine plate without PCM, the coded temperature against the same plate with continuous flow. Same-plate value computed from the printed labels of Fig. 15(a), p.20: 2.48 against 7.39 J."
+R0462,R0462-p4,usable,no,"the pump never ran, so the case compares no flow with flow; same rule as R0050-p2"
+R0462,R0462-p5,usable,no,"the pump never ran, so the case compares no flow with flow; same rule as R0050-p2"
+R0462,R0462-p6,usable,no,"the pump never ran, so the case compares no flow with flow; same rule as R0050-p2"
+R0095,R0095-p1,usable,no,"the plotted inlet flow (Fig. 9) is an aliased wave of 8 to 16 min with a mean flow below the steady case, so the energy change is not an effect of the stated pulsation at equal mean flow (wo_st_frequency_not_applied.csv)"
+R0095,R0095-p2,usable,no,"the plotted inlet flow (Fig. 9) is an aliased wave of 8 to 16 min with a mean flow below the steady case, so the energy change is not an effect of the stated pulsation at equal mean flow (wo_st_frequency_not_applied.csv)"
+R0095,R0095-p3,usable,no,"the plotted inlet flow (Fig. 9) is an aliased wave of 8 to 16 min with a mean flow below the steady case, so the energy change is not an effect of the stated pulsation at equal mean flow (wo_st_frequency_not_applied.csv)"
+R0131,,basis_code,equal_mean_flow,"square-wave reversal at constant speed against steady flow of equal speed: same rule as the other square-wave reversal reports (R0101, R0132, R0431, R0436, R0446, R0471)"
+R0131,R0131-p1,baseline_code,steady_equal_mean,"square-wave reversal at constant speed against steady flow of equal speed: same rule as the other square-wave reversal reports (R0101, R0132, R0431, R0436, R0446, R0471)"
+R0131,R0131-p2,baseline_code,steady_equal_mean,"square-wave reversal at constant speed against steady flow of equal speed: same rule as the other square-wave reversal reports (R0101, R0132, R0431, R0436, R0446, R0471)"
+R0131,R0131-p3,baseline_code,steady_equal_mean,"square-wave reversal at constant speed against steady flow of equal speed: same rule as the other square-wave reversal reports (R0101, R0132, R0431, R0436, R0446, R0471)"
+R0131,R0131-p4,baseline_code,steady_equal_mean,"square-wave reversal at constant speed against steady flow of equal speed: same rule as the other square-wave reversal reports (R0101, R0132, R0431, R0436, R0446, R0471)"
+R0506,,periodic_detail,"Single 1C charging transient (and a 3C 300 s + 1C 2700 s fast charge); inlet and outlet swapped at intervals of 1800, 1200, 900 and 600 s (one full cycle = 2 x interval); no periodic state sought.",Fig. 11 legend prints 1200 s; the 120 s of the Fig. 10 caption is a misprint (late_point_checks.csv)
+R0568,R0568-p4,improvement,0,"Nu 5.0811 against 5.0825 steady (0.03 %) is no larger than the grid deviations of Table 1 (0.029 and 0.045 %): no change, not a loss"
+R0707,,timestep_code,not_reported,"p.8 states the procedure and the chosen 0.01 s only; no tested steps or result (method_decisions.md item 10, as for R0508, R0579 and R3642)"

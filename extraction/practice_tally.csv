@@ -1,0 +1,56 @@
+item,code,n,of
+solver_class,comsol,11,90
+solver_class,fluent,34,90
+solver_class,other_commercial,3,90
+solver_class,not_stated,16,90
+solver_class,lbm_in_house,1,90
+solver_class,openfoam,7,90
+solver_class,starccm,5,90
+solver_class,cfx,3,90
+solver_class,in_house,10,90
+flow_model,laminar,60,90
+flow_model,not_applicable,11,90
+flow_model,rans_k_epsilon,6,90
+flow_model,rans_k_omega_sst,6,90
+flow_model,not_stated,6,90
+flow_model,dns,1,90
+cht_code,yes,55,90
+cht_code,not_applicable,10,90
+cht_code,no,21,90
+cht_code,unclear,4,90
+property_code,constant,60,90
+property_code,not_stated,21,90
+property_code,temperature_dependent,9,90
+inlet_bc_code,mass_flow_waveform,3,90
+inlet_bc_code,valve_or_switching,9,90
+inlet_bc_code,velocity_waveform,37,90
+inlet_bc_code,not_stated,1,90
+inlet_bc_code,pump_control,31,90
+inlet_bc_code,other,4,90
+inlet_bc_code,pressure_waveform,2,90
+inlet_bc_code,moving_wall_or_piston,3,90
+periodic_code,not_applicable,49,90
+periodic_code,not_stated,22,90
+periodic_code,cycles_or_criterion_stated,19,90
+mesh_code,study_reported,62,90
+mesh_code,not_applicable,9,90
+mesh_code,not_reported,15,90
+mesh_code,gci_reported,4,90
+timestep_code,not_reported,66,90
+timestep_code,study_reported,21,90
+timestep_code,not_applicable,3,90
+validation_code,own_experiment,49,90
+validation_code,literature_experiment,15,90
+validation_code,correlation_or_analytical,7,90
+validation_code,none,19,90
+hydraulic_reported (all),pumping_power,28,115
+hydraulic_reported (all),none,47,115
+hydraulic_reported (all),both,15,115
+hydraulic_reported (all),pressure_drop,21,115
+hydraulic_reported (all),pec_only,4,115
+basis_code (all),other,31,115
+basis_code (all),equal_mean_flow,52,115
+basis_code (all),not_stated,15,115
+basis_code (all),equal_pumping_power,3,115
+basis_code (all),equal_pressure,1,115
+basis_code (all),equal_peak_flow,13,115

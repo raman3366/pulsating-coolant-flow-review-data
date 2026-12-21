@@ -1,0 +1,172 @@
+macro,value,source
+nIdentified,11930,prisma_counts.csv identification
+nDatabase,3079,prisma
+nOtherLists,170,prisma
+nCitationSearch,8681,prisma
+nDuplicates,2305,prisma
+nAutoExcluded,5799,prisma
+nTitleOnly,"1,975","screening decisions, basis = title_only"
+nScreened,3826,prisma
+nExcludedTA,2321,prisma
+nDualScreened,772,prisma
+nCore,11,prisma
+nFallback,127,prisma
+nMaybe,47,prisma
+nMechanism,718,prisma
+nContextReview,272,prisma
+nContextImmersion,219,prisma
+nContextOther,111,prisma
+nSought,174,prisma
+nNotRetrieved,37,prisma
+nAssessed,137,prisma
+nExcludedFT,22,prisma
+nIncluded,115,extraction_studies.csv decision include_*
+nSynth,75,extraction_studies.csv
+nSched,40,extraction_studies.csv
+nImmersionIncl,11,extraction_studies.csv immersion=yes
+nImmersionSynth,5,extraction_studies.csv
+nAppBattery,21,extraction_studies.csv application (synthesis set)
+nAppPowerElec,3,extraction_studies.csv application (synthesis set)
+nAppServer,11,extraction_studies.csv application (synthesis set)
+nAppHeatSink,20,extraction_studies.csv application (synthesis set)
+nAppChannel,20,extraction_studies.csv application (synthesis set)
+nTypePeriodic,46,"extraction_studies.csv unsteady_type, first listed (synthesis set)"
+nTypeRecip,14,"extraction_studies.csv unsteady_type, first listed (synthesis set)"
+nTypeIntermittent,10,"extraction_studies.csv unsteady_type, first listed (synthesis set)"
+nTypeJet,5,"extraction_studies.csv unsteady_type, first listed (synthesis set)"
+nMethodNum,55,extraction_studies.csv method (included)
+nMethodExp,25,extraction_studies.csv method (included)
+nMethodBoth,35,extraction_studies.csv method (included)
+nPoints,822,extraction.csv rows
+nValues,4782,extraction_values.csv rows
+nStudiesIncl,107,extraction/study_groups.csv
+nStudiesSynth,67,extraction/study_groups.csv
+nStudiesSched,40,extraction/study_groups.csv
+nPtsWo,140,extraction/wo_st.csv Wo
+nStudiesWo,27,extraction/wo_st.csv Wo
+nPtsSt,112,extraction/wo_st.csv St
+nStudiesSt,20,extraction/wo_st.csv St
+nPtsA,161,extraction/wo_st.csv A
+nStudiesA,22,extraction/wo_st.csv A
+nPtsRe,310,extraction/wo_st.csv Re_mean
+nStudiesRe,45,extraction/wo_st.csv Re_mean
+nPtsWoAssumed,61,extraction/wo_st.csv Wo_assumed
+nStudiesWoAssumed,12,extraction/wo_st.csv Wo_assumed
+nAbstractOnly,22,extraction/abstract_only.csv minus papers now held in full text
+nVerPublished,92,fulltext/manifest.csv version of included reports
+nVerManuscript,18,accepted or submitted manuscripts
+nVerThesis,5,thesis or report on the same work
+sPts,245,"extraction/synthesis_points.csv (usable, checked synthesis points, any baseline)"
+sPulsationPts,10,"same, compared with another pulsation; not used below"
+sTcPts,84,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) with a signed percentage thermal change"
+sTcStudies,31,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow)"
+sWoPts,21,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) and strict Wo"
+sWoStudies,6,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) and strict Wo"
+sStPts,15,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) and strict St"
+sBothReports,7,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow): reports with both"
+sTcReports,35,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow): reports"
+sWoAssumedPts,7,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) with only the assumed-property Wo"
+wGainPts,36,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) with strict Wo, coded direction +1"
+wGainMin,0.057,"same, lowest Wo"
+wGainMax,90.5,"same, highest Wo"
+wLossPts,14,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) with strict Wo, coded direction -1"
+wLossMin,0.28,"same, lowest Wo"
+wLossMax,5.31,"same, highest Wo"
+wLossEqPts,3,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) with strict Wo, coded loss, equal mean flow"
+wLossEqMin,2.6,"same, lowest Wo"
+wLossEqMax,5.31,"same, highest Wo"
+mATcPts,24,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow): periodic percentage changes with an amplitude ratio A"
+sHydReports,9,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow): reports with a percentage hydraulic change"
+sPaired,3,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow): thermal and hydraulic change on one point"
+bEqualMean,61,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) baseline_code"
+bEqualPower,12,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) baseline_code"
+bEqualPeak,2,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) baseline_code"
+bOther,9,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) baseline_code"
+dirGain,34,direction of effect per study
+dirBoth,9,direction of effect per study
+dirLoss,4,direction of effect per study
+dirNone,0,direction of effect per study
+dirTotal,47,direction of effect per study
+mNuPts,45,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) periodic nu_or_h"
+mNuStudies,19,same
+mNuBest,22,"same, label names a best, maximum, optimum or peak case"
+mNuMed,16.5,same (per cent)
+mNuMin,$-$25,same (per cent)
+mNuMax,330,same (per cent)
+mUniPts,7,"extraction/synthesis_points.csv (usable, checked synthesis points against steady flow) reciprocating temperature_uniformity"
+mUniStudies,5,same
+mUniBest,2,"same, label names a best, maximum, optimum or peak case"
+mUniMed,71.8,same (per cent)
+mUniMin,13.5,same (per cent)
+mUniMax,75.8,same (per cent)
+pFluent,34,extraction/practice_tally.csv solver_class = fluent
+pComsol,11,extraction/practice_tally.csv solver_class = comsol
+pSolverNone,16,extraction/practice_tally.csv solver_class = not_stated
+pLaminar,60,extraction/practice_tally.csv flow_model = laminar
+pKeps,6,extraction/practice_tally.csv flow_model = rans_k_epsilon
+pSst,6,extraction/practice_tally.csv flow_model = rans_k_omega_sst
+pPropConst,60,extraction/practice_tally.csv property_code = constant
+pPropNone,21,extraction/practice_tally.csv property_code = not_stated
+pPropT,9,extraction/practice_tally.csv property_code = temperature_dependent
+pInVel,37,extraction/practice_tally.csv inlet_bc_code = velocity_waveform
+pInMass,3,extraction/practice_tally.csv inlet_bc_code = mass_flow_waveform
+pInPress,2,extraction/practice_tally.csv inlet_bc_code = pressure_waveform
+pInPiston,3,extraction/practice_tally.csv inlet_bc_code = moving_wall_or_piston
+pInPump,31,extraction/practice_tally.csv inlet_bc_code = pump_control
+pInValve,9,extraction/practice_tally.csv inlet_bc_code = valve_or_switching
+pValOwn,49,extraction/practice_tally.csv validation_code = own_experiment
+pValCorr,7,extraction/practice_tally.csv validation_code = correlation_or_analytical
+pValNone,19,extraction/practice_tally.csv validation_code = none
+hNone,47,extraction/practice_tally.csv hydraulic_reported (all) = none
+hPec,4,extraction/practice_tally.csv hydraulic_reported (all) = pec_only
+hPower,28,extraction/practice_tally.csv hydraulic_reported (all) = pumping_power
+hDp,21,extraction/practice_tally.csv hydraulic_reported (all) = pressure_drop
+hBoth,15,extraction/practice_tally.csv hydraulic_reported (all) = both
+hEqualPower,3,extraction/practice_tally.csv basis_code (all) = equal_pumping_power
+pAll,90,included reports with a numerical part
+fMesh,66,figures/fig_practice_data.csv yes
+fMeshOf,81,figures/fig_practice_data.csv yes + no
+fGci,4,figures/fig_practice_data.csv yes
+fGciOf,81,figures/fig_practice_data.csv yes + no
+fStep,21,figures/fig_practice_data.csv yes
+fStepOf,87,figures/fig_practice_data.csv yes + no
+fCyc,19,figures/fig_practice_data.csv yes
+fCycOf,41,figures/fig_practice_data.csv yes + no
+fCht,55,figures/fig_practice_data.csv yes
+fChtOf,80,figures/fig_practice_data.csv yes + no
+fVal,64,figures/fig_practice_data.csv yes
+fValOf,90,figures/fig_practice_data.csv yes + no
+fFlow,73,figures/fig_practice_data.csv yes
+fFlowOf,79,figures/fig_practice_data.csv yes + no
+eRows,138,extraction/scheduled_savings.csv in_figure = yes
+eReports,27,"extraction/scheduled_savings.csv in_figure = yes, reports"
+eNone,13,controller-scheduled reports without a usable numeric energy comparison
+eMeanReports,1,"extraction/scheduled_savings.csv in_figure = yes, reference equal_mean: reports"
+eMeanMed,21,"extraction/scheduled_savings.csv in_figure = yes, reference equal_mean: median over reports of each report's median saving, per cent"
+eMeanLo,20.9,"extraction/scheduled_savings.csv in_figure = yes, reference equal_mean: smallest saving, per cent"
+eMeanHi,20.9,"extraction/scheduled_savings.csv in_figure = yes, reference equal_mean: largest saving, per cent"
+eSmallReports,2,"extraction/scheduled_savings.csv in_figure = yes, reference smallest_constant: reports"
+eSmallMed,38,"extraction/scheduled_savings.csv in_figure = yes, reference smallest_constant: median over reports of each report's median saving, per cent"
+eSmallLo,8.85,"extraction/scheduled_savings.csv in_figure = yes, reference smallest_constant: smallest saving, per cent"
+eSmallHi,75.7,"extraction/scheduled_savings.csv in_figure = yes, reference smallest_constant: largest saving, per cent"
+eCtrlReports,11,"extraction/scheduled_savings.csv in_figure = yes, reference controller: reports"
+eCtrlMed,11,"extraction/scheduled_savings.csv in_figure = yes, reference controller: median over reports of each report's median saving, per cent"
+eCtrlLo,$-$0.1,"extraction/scheduled_savings.csv in_figure = yes, reference controller: smallest saving, per cent"
+eCtrlHi,89.6,"extraction/scheduled_savings.csv in_figure = yes, reference controller: largest saving, per cent"
+eOtherReports,5,"extraction/scheduled_savings.csv in_figure = yes, reference other_constant: reports"
+eOtherMed,70,"extraction/scheduled_savings.csv in_figure = yes, reference other_constant: median over reports of each report's median saving, per cent"
+eOtherLo,$-$152,"extraction/scheduled_savings.csv in_figure = yes, reference other_constant: smallest saving, per cent"
+eOtherHi,100,"extraction/scheduled_savings.csv in_figure = yes, reference other_constant: largest saving, per cent"
+eOnReports,11,"extraction/scheduled_savings.csv in_figure = yes, reference on_rate_constant: reports"
+eOnMed,58,"extraction/scheduled_savings.csv in_figure = yes, reference on_rate_constant: median over reports of each report's median saving, per cent"
+eOnLo,21.2,"extraction/scheduled_savings.csv in_figure = yes, reference on_rate_constant: smallest saving, per cent"
+eOnHi,97,"extraction/scheduled_savings.csv in_figure = yes, reference on_rate_constant: largest saving, per cent"
+eOnPumpReports,10,"extraction/scheduled_savings.csv in_figure = yes, reference on_rate_constant, pump energy, power or proxy only: reports"
+eOnPumpMed,62,"extraction/scheduled_savings.csv in_figure = yes, reference on_rate_constant, pump energy, power or proxy only: median over reports of each report's median saving, per cent"
+eCtrlPumpReports,4,"extraction/scheduled_savings.csv in_figure = yes, reference controller, pump energy, power or proxy only: reports"
+eCtrlPumpMed,38,"extraction/scheduled_savings.csv in_figure = yes, reference controller, pump energy, power or proxy only: median over reports of each report's median saving, per cent"
+eCtrlSysReports,9,"extraction/scheduled_savings.csv in_figure = yes, reference controller, cooling-system energy only (compressor, chiller or fan; not always the pump): reports"
+eCtrlSysMed,11,"extraction/scheduled_savings.csv in_figure = yes, reference controller, cooling-system energy only (compressor, chiller or fan; not always the pump): median over reports of each report's median saving, per cent"
+eOnHot,9,"extraction/scheduled_savings.csv in_figure = yes, constant-flow reference at on rate or other: reports with a hotter scheduled case"
+eOnKnown,10,same: reports that state the thermal effect
+eSystem,10,extraction/scheduled_savings.csv in_figure = yes: reports that count cooling-system energy

@@ -1,0 +1,2 @@
+rid,reason
+R0471,"No velocity is derived from the stated Re 891: the paper gives neither the length basis of Re nor the flow area, and Re 891 fits the whole 5 g/s in one channel, not in the five parallel channels described (checker note, R0471-p1). Wo is unaffected; St and u stay empty."

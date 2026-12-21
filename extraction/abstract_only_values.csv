@@ -1,0 +1,94 @@
+rid,no,quantity,value,context,values_checked,access
+R0049,A73,output ratio,50 %,pulse cooling: pack temperature stays in a reasonable range,yes,abstract only
+R0049,A73,time-averaged pump power consumption reduction,87.6 %,"output ratio 50 %, compared with bottom inlet and top outlet scheme",yes,abstract only
+R0049,A73,output ratio (optimal trade-off),25 %,at the same average flow rate,yes,abstract only
+R0049,A73,maximum temperature decrease,23.7 %,"output ratio 25 %, same average flow rate, vs bottom inlet and top outlet scheme",yes,abstract only
+R0049,A73,maximum temperature difference decrease,13.9 %,"output ratio 25 %, same average flow rate, vs bottom inlet and top outlet scheme",yes,abstract only
+R0050,A90,"maximum reductions in maximum temperature, maximum temperature difference, pumping cost and voltage deviation","4.9%, 8.9%, 48.8% and 10.3%",flow guides with fish-shaped holes vs other flow guide designs,yes,abstract only
+R0050,A90,output ratio,50%,staggered pulse method shows its advantage over synchronous pulse in temperature regulation and voltage equalization,yes,abstract only
+R0050,A90,output ratio,25%,"equivalent average flow rate; staggered pulse improves stability, cooling, equalization and overall heat transfer",yes,abstract only
+R0050,A90,power per $1 per m3 invested,approximately 15.7 W,proposed BTMS,yes,abstract only
+R0050,A90,power per $1 per m3 invested,about 15 W,Tesla Model S,yes,abstract only
+R0052,A67,cell temperature controlled during fast charging,around 50 °C,reciprocating liquid immersion cooling during fast charging,yes,abstract only
+R0096,A66,optimal average heat transfer coefficient,394.7012 W m−2 °C−1,Pareto optimum from NSGA-II,yes,abstract only
+R0096,A66,optimal energy consumption,0.1086 J,Pareto optimum from NSGA-II,yes,abstract only
+R0096,A66,optimal steady flow velocity vin,0.02392 m/s,design variable at Pareto optimum,yes,abstract only
+R0096,A66,optimal pulsation amplitude A,0.1778,design variable at Pareto optimum,yes,abstract only
+R0096,A66,optimal pulsation frequency,3.1846 Hz,design variable at Pareto optimum,yes,abstract only
+R0109,A78,Pulsation frequency range,1 to 8 Hz,Heart wave-like pulsations from the rotary pulse generator,yes,abstract only
+R0109,A78,Reynolds number,"260, 420, 580, and 740",Laminar regime test cases,yes,abstract only
+R0109,A78,Number of microchannels,40 parallel straight microchannels,Heat sink geometry,yes,abstract only
+R0109,A78,Maximum Nusselt number enhancement,15.6 % at Re = 420,Pulsating vs steady flow,yes,abstract only
+R0110,A86,Time-averaged Reynolds number,222,Maintained constant for pulsating cases,yes,abstract only
+R0110,A86,Peak Reynolds number,1110,Peak value of pulsating flow,yes,abstract only
+R0110,A86,Pulsation Strouhal number range,0.14 to 2.23,Varied in the study,yes,abstract only
+R0110,A86,Maximum Nusselt number increase,140%,Compared with the steady case,yes,abstract only
+R0110,A86,Thermal performance factor,1.58,"At the maximum Nusselt number increase, vs steady case",yes,abstract only
+R0110,A86,Strouhal number at optimum,1.4,Where the convective distance over one pulsation cycle equals the Schwartz-D unit length,yes,abstract only
+R0110,A86,Temporal variation of Nusselt number,2.90%,Decreases to this value as Strouhal number increases,yes,abstract only
+R0110,A86,Spatial non-uniformity across the structure,30% lower than the steady case,Remains constantly lower for pulsating flow,yes,abstract only
+R0117,A81,Pulse frequency range,21 to 70 pulses/min,Increase in pulse frequency over this range reduced outlet temperature,yes,abstract only
+R0117,A81,Temperature reduction,up to 20°C,"Most pronounced reduction across the frequency range, at the stated heat flux",yes,abstract only
+R0117,A81,Heat flux,3.6 W/cm 2,Condition with the most pronounced temperature reduction,yes,abstract only
+R0117,A81,Deviation between numerical and experimental results,4.7%,Validation of the numerical investigation,yes,abstract only
+R0120,A25,pulsating flow frequency range giving lowest battery surface temperature Tb,0.03 Hz to 0.05 Hz,⊥-shaped OHP liquid-cooling system,yes,abstract only
+R0120,A25,frequency above which OHP cannot operate stably,0.06 Hz,pulsating flow,yes,abstract only
+R0120,A25,cooling initiation temperature giving better Tb,between 45 °C and 47 °C,pulsating flow,yes,abstract only
+R0120,A25,pulsating flow duty cycles,38% and 62%,both let the OHP run effectively,yes,abstract only
+R0120,A25,temperature rise of Tb,17.5 °C,new system with OHP under optimum pulsating flow,yes,abstract only
+R0120,A25,decrease in temperature rise,9.8%,vs system without OHP,yes,abstract only
+R0140,A80,discharge rate,3C,baffle arrangement comparison,yes,abstract only
+R0140,A80,maximum temperature reduction,7.5 % and 4.7 %,"stepped layered baffle vs no baffle and uniform layered baffle respectively, 3C",yes,abstract only
+R0140,A80,maximum temperature difference reduction,22.5 % and 12.2 %,"stepped layered baffle vs no baffle and uniform layered baffle respectively, 3C",yes,abstract only
+R0140,A80,time-averaged PEC (maximum),1.09,dual-pulse synergistic cooling at 20 % output ratio,yes,abstract only
+R0140,A80,time-averaged PEC advantage of scheme 2,6.6 % and 7.8 %,"scheme 2 exceeds schemes 1 and 3 respectively, under dual-pulse synergistic strategy",yes,abstract only
+R0141,C14,Charging condition,4C fast charging for 15 min,Harshest non-uniformly degraded module,yes,abstract only
+R0141,C14,Maximum temperature (uncontrolled),T_max: 437.5 K,Harshest non-uniformly degraded module after 4C fast charging for 15 min,yes,abstract only
+R0141,C14,Temperature standard deviation (uncontrolled),TSD: 5.5 K,Same condition,yes,abstract only
+R0141,C14,Controlled maximum temperature and TSD,"T_max: 316.85 K, TSD: 2.3 K",Under the coolant flow rate threshold,yes,abstract only
+R0141,C14,Coolant flow rate threshold,0.005 kg/s,Threshold for acceptable control,yes,abstract only
+R0148,A91,duty cycle,75%,multi-inlet staggered (MIS) pulse method keeps pack temperature in limits,yes,abstract only
+R0148,A91,time-averaged power consumption reduction,43.2%,"MIS pulse at 75% duty cycle, relative to steady flow",yes,abstract only
+R0148,A91,duty cycle (optimal),25%,"MIS pulse, balancing power consumption and heat dissipation",yes,abstract only
+R0435,A74,reduction in maximum battery surface temperature,as much as 3.44◦C,NC+PCM+EC hybrid vs conventional liquid cooling,yes,abstract only
+R0435,A74,power consumption penalty,5%,NC+PCM+EC hybrid vs conventional liquid cooling,yes,abstract only
+R0435,A74,increase in battery charge cycles,approximately 6%–15%,hybrid system,yes,abstract only
+R0472,A93,reduction in maximum battery temperature difference,up to 22.89%,"optimized pulsed flow, experimental",yes,abstract only
+R0478,A75,reduction in average battery temperature difference,0.5 K,"PCM incorporation, inlet water velocity 0.005 m/s, WLTP cycle",yes,abstract only
+R0478,A75,inlet water velocity,0.005 m/s,WLTP cycle case,yes,abstract only
+R0478,A75,reduction in time temperature difference exceeds 5 K,65 %,periodically altering flow direction,yes,abstract only
+R0485,C7,Reduction in Tmax after multi-objective optimisation,24 % reduction in Tmax to 30.13 °C,Optimised DIC-IC design,yes,abstract only
+R0485,C7,Reduction in ΔTmax after multi-objective optimisation,70 % reduction in ΔTmax to 3.58 °C,Optimised DIC-IC design,yes,abstract only
+R0485,C7,Power consumption,0.7 m3/s3,Optimised design (unit as written in the abstract),yes,abstract only
+R0485,C7,Energy usage reduction,up to 95 %,Compared to initial designs,yes,abstract only
+R0485,C7,Additional reduction in Tmax and ΔTmax (boost mode),5.9 % and 4.3 %,Under 5C discharge,yes,abstract only
+R0499,B10,Mean difference in |dT/dt| between TR and 2C (steady convection),below 0.01 K s-1,Early-time slopes hard to separate under steady convection,yes,abstract only
+R0499,B10,TR–2C |dT/dt| gap amplification (pulsating convection),roughly one order of magnitude,Pulsating vs steady single-phase convection at the same mean inlet velocity,yes,abstract only
+R0499,B10,Average TR–2C |dT/dt| difference (pulsating convection),exceeding 0.1 K s-1,While preserving comparable overall cooling performance,yes,abstract only
+R0499,B10,Mean and standard deviation of |dT/dt| in TR relative to 2C,nearly twice,Under pulsating conditions,yes,abstract only
+R0499,B10,RMS energy gain G_E,1.9–2.2,For sliding-window lengths Δ = 1–20 s,yes,abstract only
+R0499,B10,Share of TR slopes exceeding two standard deviations above 2C baseline,approximately 15–21%,Multi-scale sliding-window slope analysis,yes,abstract only
+R0499,B10,Share of TR slopes exceeding three standard deviations above 2C baseline,8–11%,Multi-scale sliding-window slope analysis,yes,abstract only
+R0564,A18,Inconel heater foil thickness,12.5 µm thick,Uniformly heated bottom section approximating a constant heat flux boundary,yes,abstract only
+R0564,A18,Volumetric heat generation rate,up to 360 MW/m3,In the heated Inconel foil,yes,abstract only
+R0564,A18,Womersley number,2.59,Asymmetric sinusoidal pulsating flows (leading and lagging profiles),yes,abstract only
+R0564,A18,Flow rate amplitude ratio,3,Fixed for the asymmetric pulsation cases,yes,abstract only
+R0564,A18,Heat transfer enhancement over steady flow,about 28%,Effect of high pulsation flow-rate amplitude,yes,abstract only
+R0577,A50,Womersley number,below 5,asymmetric excitation waveform pulsation study in microchannels,yes,abstract only
+R0577,A50,pulsation amplitude,below 0.055,asymmetric excitation waveform pulsation study in microchannels,yes,abstract only
+R0593,A72,Channel hydraulic diameter,less than 1 mm,General description of the microchannel heat sink,yes,abstract only
+R0613,A22,Net-flow Reynolds number,100 and 250,Laminar net-flow cases,yes,abstract only
+R0613,A22,Oscillation amplitude,3mm and 5mm,Oscillatory flow conditions,yes,abstract only
+R0613,A22,Oscillation frequency range,0Hz to 45Hz,Oscillatory flow conditions,yes,abstract only
+R0613,A22,Highest Nusselt number,61.93,"Net-flow Reynolds number of 250, oscillation amplitude of 3mm and a Ψ value of 7 (45Hz)",yes,abstract only
+R0613,A22,Maximum Nusselt number enhancement vs steady flow,4 fold increase,Re n of 100,yes,abstract only
+R0613,A22,Maximum Nusselt number enhancement vs steady flow,7.6 fold increase,Re n of 250,yes,abstract only
+R0672,A53,Reynolds number range,1–100,Range over which the thermal performance parameter of the clockwise/anti-clockwise twisted sinusoidal wavy microchannel was assessed; pulsation amplitude and Strouhal number were also varied,yes,abstract only
+R0749,A1,increase in heat dissipation rate,about 4.3 times,"microchannel with synthetic jet vs without jet, within tested parameter range",yes,abstract only
+R1350,A20,converter power rating,100 kW,semiconductor power converter liquid cooler,yes,abstract only
+R1350,A20,coolant flow range,3-1.5 L/min,pulsed vs conventional circulation tests,yes,abstract only
+R1350,A20,increase in thermal capacity and current load,almost 2.5 times,"pulsating heat transfer enhancement vs conventional circulation, depending on heat power and coolant flow",yes,abstract only
+R1752,C15,Module maximum temperature and TSD (uncooled/uncontrolled),164.35 °C and 5.5 K,Under 4 C charging (60% SOH),yes,abstract only
+R1752,C15,Controlled module temperature,"T max: 43.7 °C, TSD: 2.3 K","Most challenging operation (4 C charging, 60% SOH), through immersion cooling",yes,abstract only
+R1752,C15,"T max, TSD and energy cost with threshold q1","below 33 °C, 6 K, and 180 kJ",Coolant flow rate threshold q 1 for all-lifespan cooling control,yes,abstract only
+R2974,A62,Reduction of overall thermal resistance,up to 35%,"Numerical results, intermittent jet with cylindrical-groove heat sink surface vs quasi-steady flow",yes,abstract only

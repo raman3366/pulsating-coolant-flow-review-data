@@ -1,0 +1,50 @@
+stage,item,n,notes
+identification,database: Crossref,104,
+identification,database: OpenAlex,2147,
+identification,database: SemanticScholar,780,
+identification,database: arXiv,48,
+identification,"database records, total",3079,
+identification,other method: the earlier bibliographies of the authors and literature notes,44,
+identification,other method: the earlier bibliography of the authors,112,
+identification,other method: list of known papers,14,
+identification,other method: citation searching (round 1),4307,
+identification,other method: citation searching (round 2),4374,
+removed before screening,duplicates (database + other lists),1009,
+removed before screening,duplicates (citation searching vs. known records),1289,
+removed before screening,"marked ineligible by automation (citation searching, no unsteady-flow term)",5799,listed in search/snowball*_auto_excluded.csv
+removed before screening,"duplicates removed, total",2305,"identified 11,930 (3,079 databases + 170 other lists + 8,681 citation searching) - 5,799 automation - 3,826 screened; = 1,009 (database and lists) + 1,289 (citation results already known) + 7 (citation results merged with other records in the final title/DOI deduplication)"
+screening,records screened (title/abstract),3826,
+screening,records excluded,2321,
+screening,"  excluded, reason E1",161,
+screening,"  excluded, reason E2",341,
+screening,"  excluded, reason E3",143,
+screening,"  excluded, reason E4",131,
+screening,"  excluded, reason E5",446,
+screening,"  excluded, reason E6",51,
+screening,"  excluded, reason E7",23,
+screening,"  excluded, reason E9",1025,
+screening,passed to full-text stage: core,11,
+screening,passed to full-text stage: fallback,127,
+screening,passed to full-text stage: mechanism,718,
+screening,passed to full-text stage: context_review,272,
+screening,passed to full-text stage: context_immersion,219,
+screening,passed to full-text stage: context_other,111,
+screening,undecided: maybe,47,
+screening,undecided: pending,0,
+screening,dual-screened records (blind second screener),772,raw agreement 657/772
+retrieval,reports sought for retrieval,174,"in scope after the scope decision (core, fallback, maybe); fulltext_needed.csv; key reviews tracked separately"
+retrieval,reports not retrieved,37,"22 have an abstract (narrative use only, flagged); 15 have none"
+eligibility,reports assessed for eligibility (full text),137,extractor + independent checker per paper (screening/fulltext_eligibility.csv)
+eligibility,reports excluded,22,
+eligibility,"  excluded, FT1: coolant is air/gas only",3,
+eligibility,"  excluded, FT2: coolant flow not time-varying",7,
+eligibility,"  excluded, FT4: no thermal outcome",1,
+eligibility,"  excluded, FT5: same study as another report",4,R2098 counted under FT5 (duplicate record of R0625)
+eligibility,"  excluded, FT7: two-phase or heat pipe only",2,
+eligibility,"  excluded, FT9: other (pump side effect, method paper, no coolant model, fault study)",5,
+other sources,"report from another source (R9001, author-supplied, not in the search records): assessed",1,
+other sources,"  excluded, FT1: coolant is air/gas only",1,
+included,reports included,115,extraction_studies.csv
+included,"  quantitative synthesis set (periodic, reciprocating, intermittent, jet)",75,
+included,  controller-scheduled flow (separate section),40,
+included,studies included (same-rig reports grouped; extraction/study_groups.csv),107,

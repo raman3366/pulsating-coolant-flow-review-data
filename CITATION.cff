@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Pulsating and intermittent coolant flow in liquid thermal management of batteries and electronics: systematic-review data and code"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: Lakshmipathi
+    given-names: Anantha Raman
+    orcid: "https://orcid.org/0000-0003-3465-286X"
+    affiliation: "Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of Technology, Chennai, Tamil Nadu, India - 600124"
+    email: raman3366@gmail.com
+  - family-names: Balakrishnan
+    given-names: Deepanraj
+    orcid: "https://orcid.org/0000-0001-8986-6692"
+    affiliation: "Department of Mechanical Engineering, Prince Mohammad Bin Fahd University, Al-Khobar 31952, Saudi Arabia"

@@ -1,0 +1,149 @@
+rid,doi,title,version,source,license,title_match,pages
+R1880,10.3390/en16062842,Cooling of Concentrated Photovoltaic Cells—A Review and the Perspective of Pulsating Flow Cooling,publishedVersion,openalex:Energies,cc-by,1.0,23
+R1714,10.21926/rpse.2604024,Immersion Cooling Technologies in High-Density Computing: Review and Future Perspectives,publishedVersion,openalex:Recent Progress in Science and Engineering,cc-by,1.0,49
+R0119,10.18280/ijht.390525,Water/Nanofluid Pulsating Flow in Thermoelectric Module for Cooling Electric Vehicle Battery Systems,publishedVersion,openalex:International Journal of Heat and Technology,,1.0,9
+R0048,10.2139/ssrn.5281188,A Compact Hybrid Battery Thermal Management System for Enhanced Cooling,submittedVersion,openalex:arXiv,cc-by,1.0,22
+R2140,10.1038/s41598-026-53067-5,Effect of a multi-pass alumina water nanofluid tube embedded in PCM on the thermal management of a lithium-ion battery pack,publishedVersion,openalex:Scientific Reports,cc-by-nc-nd,1.0,32
+R0734,10.5098/hmt.15.16,CFD-BASED STUDY ON HEAT TRANSFER ENHANCEMENT BEHIND A PROJECTION IN A MINIATURIZED FLOW CHANNEL BY PULSATING FLOW,publishedVersion,openalex:Frontiers in Heat and Mass Transfer,,1.0,8
+R0569,10.3390/fluids7040132,Experimental and Analytical Studies of Reciprocating Flow Heat Transfer in a Reciprocating Loop Device for Electronics Cooling,publishedVersion,openalex:Fluids,cc-by,1.0,13
+R0645,10.5098/hmt.18.29,EFFECT OF RIB HEIGHT ON HEAT TRANSFER ENHANCEMENT BY COMBINATION OF A RIB AND PULSATING FLOW,publishedVersion,openalex:Frontiers in Heat and Mass Transfer,,1.0,9
+R0647,10.3390/en17112459,Enhancing Heat Transfer in Mini-Scale Liquid-Cooled Heat Sinks by Flow Oscillation—A Numerical Analysis,publishedVersion,openalex:Energies,cc-by,1.0,20
+R0639,10.32604/fhmt.2026.088763,Basic Study on Heat Transfer Enhancement in Straight Fins by Pulsating Flow,publishedVersion,openalex:Frontiers in Heat and Mass Transfer,,1.0,17
+R3704,10.3390/en14010033,Cooling System Energy Consumption Reduction through a Novel All-Electric Powertrain Traction Module and Control Optimization,publishedVersion,openalex:Energies,cc-by,1.0,22
+R2553,10.1016/j.applthermaleng.2020.115793,Study on a liquid cooled battery thermal management system pertaining to the transient regime,acceptedVersion,web:institutional_repository,,1.0,27
+R0097,10.1016/j.energy.2024.130832,Effects of intermittent pulsating flow on the performance of multi-channel cold plate in electric vehicle lithium-ion battery pack,acceptedVersion,web:institutional_repository,,1.0,41
+R0473,10.4271/2024-24-0019,Active Cooling for the Thermal-Management of Batteries by Means of Pulsating Channel Flows,thesis_or_report,web:thesis,,0.11,266
+R2763,10.1016/j.ijthermalsci.2024.109204,Experimental study on the control of temperature oscillation in power electronics via pulsating jet impingement,thesis_or_report,web:thesis,,0.71,155
+R0614,10.1115/1.4035937,Heat Development and Comparison Between the Steady and Pulsating Flows Through Aluminum Foam Heat Sink,thesis_or_report,web:thesis,,0.9,145
+R2512,,Investigation of a Reciprocatory Driven Heat Loop to High Heat Single Phase Liquid Cooling for Temperature Uniformity,publishedVersion,web:publisher_free,,1.0,17
+R0131,10.32920/ryerson.14647866.v1,Electronic cooling using ERG aluminum foam subjected to steady/pulsating water and γ-Al2O3-water nanofluid flows: experimental and numerical approach,thesis_or_report,web:thesis,,1.0,145
+R0172,10.1115/ht2024-131411,Heat Transfer Characteristics of Oscillating Electrohydrodynamic Liquid Flow,thesis_or_report,web:thesis,,1.0,229
+R1023,10.1109/ests62818.2025.11152430,Real-Time Blockage Detection and Autonomous Recovery in Liquid-Cooled Systems Using Digital Twins,acceptedVersion,web:author_page,,1.0,6
+R0444,10.1016/j.ijheatmasstransfer.2017.07.060,Thermal management of a large prismatic battery pack based on reciprocating flow and active control,thesis_or_report,web:thesis,,0.4,139
+R0522,10.1016/j.est.2024.114143,Simulation and reduction of nonuniform capacity fading in a cylindrical battery module via reciprocating thermal design,thesis_or_report,web:thesis,,0.27,80
+R0571,10.1016/j.ijheatmasstransfer.2018.07.077,Heat transfer enhancement strategies in a swirl flow minichannel heat sink based on hydrodynamic receptivity,publishedVersion,author,,1.00,12
+R0811,10.17485/ijst/2016/v9i11/89420,Pulsating Heat Transfer Enhancement in the Liquid Cooling System of Power Semiconductor Converter,publishedVersion,author,,1.00,5
+R0625,10.1016/j.expthermflusci.2019.109885,Experimental investigation of flow pulsation waveforms in rectangular mesochannels for high heat flux electronics cooling,publishedVersion,author,,1.00,10
+R2409,10.1080/10407782.2015.1090834,Numerical investigation of two-phase laminar pulsating nanofluid flow in a helical microchannel,publishedVersion,author,,1.00,11
+R0807,10.1299/jsmemecj.2017.j0330101,Investigation of Optimum Wave Shape of Supply Flow Rate for Developing Water Cooling Devices using Pulsating Flow,publishedVersion,author,,1.00,6
+R0755,10.1299/jsmemecj.2020.j03206,Relationship between Reynolds Number and Heat Transfer Enhancement around Heating Element in Rectangular Duct by Pulsating Flow,publishedVersion,author,,1.00,5
+R0596,,Numerical study of heat transfer and fluid flow characteristics in microchannel heat sink,thesis_or_report,author,,1.00,144
+R0579,10.1109/itherm.2014.6892347,Forced pulsatile flow to provoke chaotic advection in wavy walled microchannel heat sinks,publishedVersion,author,,1.00,8
+R0122,10.1299/jsmeted.2020.0126,Change of Cooling Performance of Pin Fin Heat sinks by Pulsating Flow,publishedVersion,author,,1.00,5
+R0127,10.26480/jtin.01.2021.26.29,CFD-BASED STUDY ON RELATIONSHIP BETWEEN COOLING PERFORMANCE OF PULSATING FLOW AND RIB HEIGHT MOUNTED IN MINI RECTANGULAR CHANNEL,publishedVersion,author,,1.00,4
+R0693,10.1299/jsmemecj.2020.j03207,Effect of Rib Height and Reynolds Number Regarding Heat Transfer Enhancement in Water-Cooling Channel Mounted Rib by Pulsating Flow,publishedVersion,author,,1.00,5
+R0446,10.1021/acsomega.0c00552,Sensitivity Analysis of the Battery Thermal Management System with a Reciprocating Cooling Strategy Combined with a Flat Heat Pipe,publishedVersion,author,,1.00,10
+R0558,10.1088/1742-6596/2116/1/012031,Experimental Investigation of Heat Transfer Enhancement by Pulsating Flow in a Minichannel,publishedVersion,author,,1.00,5
+R1684,10.1016/j.jpowsour.2022.231094,Immersion cooling for lithium-ion batteries – A review,publishedVersion,author,,1.00,19
+R0570,10.1109/tcpmt.2023.3299085,An Experimental-Numerical Study of Heat Transfer Enhancement in a Minichannel Using Asymmetric Pulsating Flows,acceptedVersion,author,,1.00,8
+R0568,10.1016/j.ijthermalsci.2022.107790,A computational conjugate heat transfer study of a rectangular minichannel undergoing sinusoidal flow pulsations,publishedVersion,author,,1.00,13
+R2926,10.1016/j.applthermaleng.2023.121911,Impact of jet intermittency on surface-structured heat sinks for electronics liquid cooling,submittedVersion,author,,1.00,11
+R0606,10.1088/1742-6596/2766/1/012180,A combined experimental and numerical approach for heat transfer enhancement in a minichannel using half rectified pulsating flows,publishedVersion,author,,1.00,7
+R1999,10.1109/tte.2024.3429202,Battery Thermal Management for Microchannel Cooling System With Scanning Flow Method,acceptedVersion,author,,1.00,12
+R0106,10.2139/ssrn.4707790,Effect of flow pulsation on heat transfer performance of biomimetic bark microchannel heat sink,publishedVersion,author,,1.00,14
+R0857,10.1016/j.csite.2024.104482,Eulerian multiphase technique for detailed investigation on hydro-thermal enhancement in a cooling microchannel using pulsating alumina nanofluid: A numerical simulation,publishedVersion,author,,1.00,22
+R0508,10.1088/1742-6596/2766/1/012221,"Numerical study on hybrid battery thermal management system integrating water, phase change material, and fins, under New European Driving Cycle",publishedVersion,author,,1.00,7
+R2141,10.4271/2025-01-8167,Reducing Temperature-Related Aging Inhomogeneities in Battery Modules Using a Switchable Thermal Management System,submittedVersion,author,,1.00,16
+R0719,10.1016/j.tsep.2025.104338,Thermal and hydraulic performance of pulsating hybrid nanofluid in a straight and helical-twist rectangular microchannel heat sinks,publishedVersion,author,,1.00,21
+R2225,10.1016/j.icheatmasstransfer.2026.111193,Liquid synthetic jet assisted immersion cooling,submittedVersion,author,,1.00,26
+R0103,10.2139/ssrn.6776645,"Pulsating flow optimization of triangular spiral microchannel heat sink: Entropy, exergy and thermo-economic analysis",submittedVersion,author,,1.00,32
+R0608,10.1115/1.4000456,"Self-Contained, Oscillating Flow Liquid Cooling System for Thin Form Factor High Performance Electronics",publishedVersion,author,,1.00,9
+R0553,10.1115/1.4006485,Effect of Flow Pulsation on the Heat Transfer Performance of a Minichannel Heat Sink,publishedVersion,author,,1.00,7
+R2344,10.1016/j.ijheatmasstransfer.2014.10.002,Heat transfer performance of a fractal silicon microchannel heat sink subjected to pulsation flow,publishedVersion,author,,1.00,8
+R0146,10.1016/j.est.2024.111060,Liquid-immersed thermal management to cylindrical lithium-ion batteries for their pack applications,submittedVersion,author,,0.78,38
+R0575,10.1016/j.icheatmasstransfer.2026.112860,A 2D and 3D numerical study of heat transfer modulation using pulsatile flow in minichannel heatsinks,submittedVersion,author,,1.00,25
+R0685,10.1115/icnmm2016-8047,Vortex Laden Flows in a Micro-Gap for Enhanced Direct Chip Cooling,publishedVersion,author,,1.00,8
+R0580,10.1016/j.applthermaleng.2017.10.124,Numerical study on the pulsating effect on heat transfer performance of pseudo-plastic fluid flow in a manifold microchannel heat sink,acceptedVersion,author,,1.00,54
+R0882,10.1016/j.tsep.2018.08.007,Experimental analysis on exergy studies of flow through a minichannel using Tio2/Water nanofluids,acceptedVersion,author,,1.00,34
+R2500,10.1002/htj.21384,Reciprocating liquid‐assisted system for electronic cooling applications,publishedVersion,author,,1.00,14
+R0116,10.1016/j.ijheatmasstransfer.2019.119139,Lattice Boltzmann study of flow pulsation on heat transfer augmentation in a louvered microchannel heat sink,publishedVersion,author,,1.00,13
+R0101,10.1002/er.5363,Effects of reciprocating liquid flow battery thermal management system on thermal characteristics and uniformity of large lithium‐ion battery pack,publishedVersion,author,,1.00,13
+R0615,10.1109/icsj.2016.7801286,CFD-based basic investigation on heat transfer characteristics of pulsating flow in narrow cooling passages,publishedVersion,author,,1.00,4
+R0836,10.1109/itherm.2019.8757378,Experimental Investigation of Resonant Flow Pulsation in Mesochannels Embedded with Wavy Fins,publishedVersion,author,,1.00,7
+R0707,10.1080/15567036.2020.1834031,Heat transfer enhancement in a microchannel using a pulsating MHD hybrid nanofluid flow,publishedVersion,author,,1.00,17
+R0100,10.1016/j.enconman.2021.114071,Experimental investigation of thermal performance for pulsating flow in a microchannel heat sink filled with PCM (paraffin/CNT composite),publishedVersion,author,,1.00,15
+R0104,10.1016/j.icheatmasstransfer.2021.105343,Experimental investigation of flow and heat transfer characteristics of pulsating flows driven by wave signals in a microchannel heat sink,publishedVersion,author,,1.00,13
+R0506,10.1002/er.7990,Liquid cooling system optimization for a cell‐to‐pack battery module under fast charging,publishedVersion,author,,1.00,13
+R1876,10.1080/15567036.2022.2113932,Oscillating flow heat transfer: a comprehensive review,publishedVersion,author,,1.00,23
+R2632,10.1016/j.applthermaleng.2022.118734,Numerical study on heat transfer enhancement by viscoelastic fluid pulsating laminar flow in rectangular microchannel heat sinks,publishedVersion,author,,1.00,17
+R0095,10.1016/j.energy.2023.127250,Effects of pulsating flow on the performance of multi-channel cold plate for thermal management of lithium-ion battery pack,publishedVersion,author,,1.00,11
+R0132,10.1016/j.enconman.2023.117378,The performance investigation and optimization of reciprocating flow applied for liquid-cooling-based battery thermal management system,publishedVersion,author,,1.00,15
+R0121,10.1109/therminic62015.2024.10732205,Enhancing controllability of forced convection cooling with minichannel heatsinks using pulsating flow,publishedVersion,author,,1.00,6
+R0523,10.1063/5.0187513,Impact of flow intermittency on heat transfer enhancement in serpentine channels,publishedVersion,author,,1.00,12
+R0124,10.1109/therminic65879.2025.11216870,Enhancing Controllability of Forced Convection Cooling with Minichannel Heatsinks Using Pulsating Flow of Variable Frequency,publishedVersion,author,,1.00,6
+R2115,10.1109/spies67451.2025.11381536,Experimental Study on Thermal Management Control of Liquid Immersion Cooling Package Module for Vehicle EPS Motor Driving,publishedVersion,author,,1.00,4
+R0098,10.1016/j.applthermaleng.2026.132584,Investigation on the heat transfer enhancement of pulsating flow in battery ribbed cooling channels,publishedVersion,author,,1.00,22
+R2511,10.1016/j.egypro.2019.01.294,Evaluation of Water Cooling Heat Sink Performance and Dynamic flow effect,publishedVersion,author,,1.00,6
+R2434,10.1016/j.applthermaleng.2017.01.069,Investigation on the promotion of temperature uniformity for the designed battery pack with liquid flow in cooling process,acceptedVersion,author,,1.00,18
+R0697,10.1016/j.ijheatmasstransfer.2019.118825,Experimental research on heat transfer enhancement and associated bubble characteristics under high-frequency reciprocating flow,publishedVersion,author,,1.00,10
+R2528,10.1016/j.enconman.2019.112280,A novel battery thermal management system coupling with PCM and optimized controllable liquid cooling for different ambient temperatures,publishedVersion,author,,1.00,17
+R2552,10.1016/j.ijheatmasstransfer.2020.120528,A hybrid battery thermal management system for electric vehicles under dynamic working conditions,publishedVersion,author,,1.00,10
+R0125,10.1016/j.applthermaleng.2022.119385,Artificial neural network-based multi-objective optimization of cooling of lithium-ion batteries used in electric vehicles utilizing pulsating coolant flow,publishedVersion,author,,1.00,17
+R1981,10.1109/tcst.2024.3508579,Fast Zone Model Predictive Control for High Capacity Battery Subpack of Electric Vehicle,publishedVersion,author,,1.00,15
+R1183,10.1016/j.applthermaleng.2024.122698,Thermal and fluid aspects of dual piezoelectric jet pump of double chambers,publishedVersion,author,,1.00,18
+R1990,10.1109/ecce58356.2025.11259588,A Reduced-Order Model for Battery Thermal Management with Varying Flow Rates,publishedVersion,author,,1.00,7
+R3401,10.1080/19942060.2024.2370941,Performance investigation of battery thermal management system based on L-shaped heat pipe coupled cold plate and optimization of controllable liquid cooling,publishedVersion,author,,1.00,26
+R0462,10.1016/j.energy.2025.134759,Enhanced thermal management system for Li-ion batteries using phase change material and liquid cooling under realistic driving cycles,publishedVersion,author,,1.00,23
+R3602,10.1007/s40998-026-01032-3,Machine Learning-Based Real-Time Dynamic Programming for Battery Thermal Management System (ML-RTDP-BTMS) for Electric Vehicles,publishedVersion,author,,1.00,12
+R3143,10.1016/j.est.2026.125062,"Extreme battery thermal management comprehensive optimization method based on pin fin heat transfer enhancement, minimum coolant predictive control and thermal fault early alarm",submittedVersion,author,,1.00,58
+R0501,10.1016/j.ifacol.2024.11.112,A New Hybrid Battery Thermal Management System: A Numerical Study,publishedVersion,author,,1.00,6
+R0758,10.1115/1.4065944,Variable Area Jet Impingement for Enhanced Junction Temperature Control of High-Power Electronics,publishedVersion,author,,1.00,10
+R0431,10.2139/ssrn.5277262,Performance Study of Reciprocating Cooling Liquid-Flow For Thermal Management of Li-Ion Batteries,submittedVersion,author,,1.00,26
+R3128,10.2139/ssrn.7157991,Hybrid Action Deep Reinforcement Learning for Stable Battery Thermal Management in Electric Vehicles,submittedVersion,author,,1.00,49
+R3754,10.2139/ssrn.4751457,Electric Vehicle Battery Thermal Management Under Extreme Fast Charging with Deep Reinforcement Learning,submittedVersion,author,,1.00,19
+R2689,10.1016/j.applthermaleng.2023.121080,Investigation on the temperature control performance and optimization strategy of a battery thermal management system combining phase change and liquid cooling,submittedVersion,author,,1.00,24
+R0720,10.1115/ipack2023-111996,Variable Area Jet Impingement for High Voltage Power Electronics,thesis_or_report,author,,1.00,150
+R1879,10.1016/j.icheatmasstransfer.2020.104859,A critical review on pulsating flow in conventional fluids and nanofluids: Thermo-hydraulic characteristics,publishedVersion,author,,1.00,27
+R1874,10.1016/j.applthermaleng.2021.117275,A comprehensive review of pulsating flow on heat transfer enhancement,publishedVersion,author,,1.00,31
+R0096,10.1016/j.energy.2023.129085,Multi-objective optimization of multi-channel cold plate under intermittent pulsating flow by RSM and NSGA-Ⅱ for thermal management of electric vehicle lithium-ion battery pack,publishedVersion,author,,1.00,11
+R0052,10.1016/j.est.2023.107177,Experimental studies of reciprocating liquid immersion cooling for 18650 lithium-ion battery under fast charging conditions,publishedVersion,author,,1.00,12
+R0114,10.1016/j.applthermaleng.2023.121070,Experimental study on heat transfer enhancement by viscoelastic fluid pulsating flow in copper-based microchannel heat sinks,publishedVersion,author,,1.00,13
+R1804,10.1016/j.rser.2024.114989,"Immersion liquid cooling for electronics: Materials, systems, applications and prospects",publishedVersion,author,,1.00,22
+R0109,10.1016/j.icheatmasstransfer.2025.109237,Enhanced heat transfer in microchannel heat sinks using heart wave-like pulsating flow,publishedVersion,author,,1.00,13
+R0140,10.1016/j.est.2025.119121,A novel immersion cooling strategy for improving the thermal performance of lithium-ion battery packs,publishedVersion,author,,1.00,14
+R1690,10.1016/j.applthermaleng.2025.126385,A comprehensive review of single-phase immersion cooling in data centres,publishedVersion,author,,1.00,23
+R0443,10.1016/j.ijheatmasstransfer.2025.127191,Integrated pulsed cooling with non-uniform channel liquid plate and phase change material for high-energy-density battery thermal management,publishedVersion,author,,1.00,17
+R1689,10.1016/j.rser.2025.115751,A review of thermal management of batteries with a focus on immersion cooling,publishedVersion,author,,1.00,25
+R0442,10.1016/j.est.2026.124226,Dynamic liquid immersion cooling strategy based on instantaneous heat production for lithium-ion battery thermal management,publishedVersion,author,,1.00,15
+R0110,10.1016/j.energy.2026.140946,Impact of pulsating flow on hydro-thermal performance of a Schwartz-D heat sink,publishedVersion,author,,1.00,9
+R1715,10.1016/j.rser.2026.116786,Single-phase immersion cooling for data centers and HPC: Recent advances and system-level challenges,publishedVersion,author,,1.00,30
+R1713,10.1016/j.applthermaleng.2026.133823,A review of immersion cooling for lithium-ion battery energy storage systems: thermal performance and scale-up challenges,publishedVersion,author,,1.00,18
+R0050,10.1016/j.apenergy.2026.127489,Improving the electro-thermal performance of battery module using a pulse liquid immersion cooling strategy,publishedVersion,author,,1.00,24
+R0472,10.1016/j.energy.2026.141907,Pulsed flow for hybrid thermal management: A multi-objective optimization and performance evaluation,publishedVersion,author,,1.00,13
+R2626,10.1016/j.renene.2022.06.025,An energy-saving battery thermal management strategy coupling tubular phase-change-material with dynamic liquid cooling under different ambient temperatures,publishedVersion,author,,1.00,13
+R3314,10.1016/j.sna.2022.113620,A heat exchanger based on the piezoelectric pump for CPU cooling,publishedVersion,author,,1.00,9
+R3404,10.1016/j.ijheatmasstransfer.2024.126062,Piezoelectric micropump cooler for high-power electronic cooling,publishedVersion,author,,1.00,12
+R2773,10.1016/j.energy.2024.133419,Multi-objective optimization of battery thermal management system based on a novel embedded hybrid cooling plate considering time-based early shutdown strategy,publishedVersion,author,,1.00,19
+R2782,10.1016/j.jpowsour.2024.236127,Research on the optimization control strategy of a battery thermal management system based on serpentine liquid cooling combined with phase change material,publishedVersion,author,,1.00,17
+R2779,10.1016/j.est.2024.113932,Optimal design and control strategy for enhanced battery thermal management,publishedVersion,author,,1.00,14
+R3694,10.1016/j.applthermaleng.2024.124654,Variable flow rate based-thermal management system for marine large-capacity battery,publishedVersion,author,,1.00,18
+R0447,10.1016/j.est.2025.119740,Efficient thermal management strategy for lithium-ion batteries using nano-phase-change emulsions coupled with dynamic flow control,publishedVersion,author,,1.00,14
+R3568,10.1016/j.energy.2025.137148,A real-time feedback and adaptive control strategy for battery thermal management system,publishedVersion,author,,1.00,15
+R3118,10.1016/j.ijheatmasstransfer.2026.128920,Biomimetic shark fin piezoelectric impact jet pump with Tesla valves for electronic package thermal management,publishedVersion,author,,1.00,13
+R3527,10.1016/j.energy.2026.141187,Dimensionless-index framework for delayed cooling coordination in PCM–liquid hybrid battery thermal management over wide ambient temperatures,publishedVersion,author,,1.00,22
+R0198,10.1016/j.ijheatmasstransfer.2026.129397,Enhanced convective cooling of a 50 W COB LED module through synergistic fluidic oscillator–Tesla valve integration under turbulent direct-liquid-cooling conditions,publishedVersion,author,,1.00,19
+R3444,10.1016/j.icheatmasstransfer.2026.111536,Investigations on fast-charging battery thermal performance with top-side composite phase change materials under delayed liquid cooling control strategies,publishedVersion,author,,1.00,17
+R3026,10.1016/j.applthermaleng.2026.129848,Three-stage optimization for battery thermal management in electric vehicles,publishedVersion,author,,1.00,19
+R9001,10.1016/j.nxener.2026.100757,Numerical simulation of finned battery casing for enhanced thermal management in electric vehicles,publishedVersion,author,,1.00,17
+R0436,10.1016/j.applthermaleng.2026.133336,Waveform-engineered reciprocating cooling for uniform battery thermal management,publishedVersion,author,,1.00,16
+R3084,10.1016/j.icheatmasstransfer.2026.112670,Research on battery thermal management and energy consumption strategies based on hybrid cooling plate,publishedVersion,author,,1.00,17
+R2230,10.1016/j.energy.2026.142257,A synergistic flow regulation strategy for enhanced thermal uniformity in immersion-cooled battery modules,publishedVersion,author,,1.00,16
+R3004,10.1016/j.ijheatmasstransfer.2026.128715,Artificial neural network optimization of a hybrid battery thermal management system with delayed liquid cooling and honeycomb-packaged composite phase change material cooling,publishedVersion,author,,1.00,15
+R3570,10.1016/j.est.2026.121039,Research on the fuzzy proportional-integral-derivative control strategy of a hybrid battery thermal management system under different ambient temperatures,publishedVersion,author,,1.00,17
+R0147,10.1016/j.est.2026.125043,Suppression of thermal runaway in lithium-ion battery modules using zonal variable flow immersion cooling,publishedVersion,author,,1.00,15
+R3025,10.1016/j.energy.2026.140520,Data-driven machine learning framework for thermal performance prediction and control of mini-channel and metal-foam assisted battery immersion cooling systems,publishedVersion,author,,1.00,23
+R0141,10.1016/j.est.2026.120820,Immersion cooling control for ununiform degraded lithium-ion batteries under fast charging,publishedVersion,author,,1.00,9
+R3001,10.1016/j.applthermaleng.2026.131409,Data-driven diffusion framework for electric vehicle battery thermal management integrating probabilistic hotspot prediction and adaptive cooling control under aging dynamics,publishedVersion,author,,1.00,19
+R3642,10.1016/j.apm.2026.117137,Optimization design and intelligent control of hybrid battery thermal management using composite phase change materials and deep learning,publishedVersion,author,,1.00,28
+R3794,10.1016/j.oceaneng.2026.128110,Hierarchical thermal management of propulsion batteries for polar electric ships under ice-load and low-temperature constraints,publishedVersion,author,,1.00,16
+R3673,10.1016/j.applthermaleng.2022.118798,Mini-channel liquid cooling system for large-sized lithium-ion battery packs by integrating step-allocated coolant scheme,publishedVersion,author,,1.00,12
+R3464,10.1016/j.applthermaleng.2026.129711,Integrated predictive control of battery thermal management in electric vehicles during driving and fast charging,publishedVersion,author,,1.00,12
+R3785,10.1016/j.est.2026.124194,A stepped wrap-around liquid cooling plate for lithium-ion battery thermal management with equal pump power comparison and optimized control,publishedVersion,author,,1.00,19
+R3812,10.1016/j.applthermaleng.2026.134167,Physics-motivated lag-aware reinforcement learning with neural surrogate acceleration for liquid-cooled battery thermal management,publishedVersion,author,,1.00,24
+R0471,10.1016/j.est.2026.125794,A self-adaptive control strategy for battery thermal management system with cold plates,publishedVersion,author,,1.00,10
+R3364,10.1016/j.energy.2023.129099,Optimization of liquid cooling heat dissipation control strategy for electric vehicle power batteries based on linear time-varying model predictive control,publishedVersion,author,,1.00,14
+R3411,10.1016/j.applthermaleng.2024.124901,A novel hybrid battery thermal management system using TPMS structure and delayed cooling scheme,publishedVersion,author,,1.00,19
+R3672,10.1016/j.applthermaleng.2025.127982,Research on the mutual influence between battery thermal management system and MPC control strategy,publishedVersion,author,,1.00,23
+R0485,10.1016/j.est.2025.117008,An advanced BPNN/RVEA coupled control strategy for novel immersed liquid cooling battery thermal management system,publishedVersion,author,,1.00,17
+R3420,10.1016/j.applthermaleng.2025.127194,Battery thermal management systems on the integration of multi-layer phase change materials and liquid cooling energy-saving strategies,publishedVersion,author,,1.00,11
+R3807,10.1016/j.est.2026.125522,Multi-objective weight tuning of model predictive control for battery thermal management using constraint-penalized push-and-pull search,publishedVersion,author,,1.00,16

@@ -1,0 +1,44 @@
+rid,field,new_value,source
+R0097,unsteady_type,periodic; intermittent,checker: both continuous sinusoidal (Eq. 19) and intermittent (Eq. 20) pulsation are simulated
+R0645,unsteady_type,intermittent,"checker: same waveform as R0734 (ramp, plateau, zero flow for half the period)"
+R0098,method,numerical,checker: the only experiment validates the battery heat model; all pulsation results are numerical
+R0569,method,experiment,checker: no simulation; the analytical part is a displacement-volume criterion and a regression fit
+R2511,method,experiment + analytical,"checker: steady correlations from experiment, scheduled-flow result from a quasi-steady calculation"
+R0755,immersion,no,checker: water duct with a heated copper cylinder standing in for a component; not immersion of a device
+R3704,application,other,"checker: EV propulsion loop (e-motor, gearbox, SiC inverter), not power electronics alone"
+R0558,application,channel,adjudication rule 1
+R0568,application,channel,adjudication rule 1
+R0127,application,channel,adjudication rule 1 (2D ribbed parallel-plate channel modelling a water-cooled device passage)
+R0693,application,channel,adjudication rule 1 (ribbed minichannel modelling a water-cooled device passage)
+R0615,application,channel,adjudication rule 1 (ribbed passage modelling a water-cooling device)
+R0755,application,channel,adjudication rule 1 (water duct with a heated cylinder)
+R0431,fluid,unnamed coolant with water-like properties (Table 2); experiment water-ethylene glycol 1:1,checker: the simulation coolant is never named
+R2409,cht,likely yes (solid helical heat-sink wall modelled),checker
+R0523,cht,both: fluid-only main study; conjugate for the validation comparison (Fig. 14),checker
+R0101,inlet_bc,coolant direction reverses with reciprocation period tau; tau not defined as a full cycle or as the time between switches,checker: frequency depends on this; flag in E03
+R0446,cycles_to_periodic,not stated (tau as a half-period is the extractor's inference),checker
+R0685,method,both (experiment is micro-PIV only; thermal results numerical),checker
+R0048,waveforms_studied,time wavelength 6 s (period vs pulse width undefined),checker
+R0050,geometry,"32-cell 18650 module fully immersed in FC-3283 with perforated fish-shaped-hole flow guides; five inlets, each with a solenoid valve",extractor left geometry empty; text taken from the checked main_findings and inlet_bc (19 Dec 2026)
+R0050,fluid,FC-3283 (fluorinated dielectric liquid),extractor left fluid empty; from the checked main_findings and property_model (19 Dec 2026)
+R3527,geometry,20-cell 18650 module with composite PCM and embedded water-cooled copper tubes,extractor left geometry empty; from the checked main_findings (19 Dec 2026)
+R3527,fluid,water,extractor left fluid empty; from the checked main_findings (19 Dec 2026)
+R2773,geometry,prismatic LFP module cooled on both sides by aluminium plates with wavy water channels and embedded PCM,extractor left geometry empty; from the checked main_findings (19 Dec 2026)
+R2773,fluid,water,extractor left fluid empty; from the checked main_findings and property_model (19 Dec 2026)
+R3411,method,numerical,checker: the only tests are HPPC and discharge of a single bare cell; module and delayed flow are simulated only (same rule as R0098)
+R0147,waveforms_studied,temperature-triggered increase from 0.05 m/s after thermal runaway is triggered (number and size of steps only in Fig. 11); other runs use constant velocity combinations (inferred),checker
+R3364,pumping_comparison_basis,"not matched by design; pump energy reported as similar for LTMPC, LTC and NMPC, much higher for LMPC (constant maximum velocity)",checker
+R3812,validation_source,"CFD model stated to have been validated, no data shown; heat-generation model validated in refs. 8 and 9 (error within 10%)",checker
+R0485,waveforms_studied,prescribed mode sequence static / equilibrium / boost (400 s each) matched to a prescribed 1C-3C-5C load sequence; threshold switching described but not shown to trigger the switches,checker
+R0471,unsteady_type,reciprocating; scheduled,checker: the fixed-period reversal arm is synthesis evidence; the threshold-triggered (adaptive) reversal arm has no set period and is read with scheduled flow
+R3642,inlet_bc,"coolant inlet velocity set in time by the rule-based controller; coolant flow modelled as steady incompressible laminar flow (no time-derivative term in the stated coolant equations, p.6)",checker
+R3672,validation_source,pack-level agreement between network and 3D model claimed only qualitatively (p.10); the within-10% figure (p.13) applies to the air-conditioning component models,checker
+R3785,pumping_comparison_basis,constant flow of equal mass-flow-cubed proxy (C1) and constant peak flow (C0); proxy assumes pressure drop proportional to flow squared,checker
+R0140,unsteady_type,intermittent,"whole-manuscript review 20 Dec 2026: the waveforms are synchronous on/off and phase-staggered two-level, which is the definition of intermittent flow used here; same code as the companion report R0050"
+R0048,findings_correction,"Faithful. The paper says Tmax falls to 38.87 °C 'on average', an odd wording worth flagging. Fig. 19 bar labels (WC 42.31, NC 42.20, WC+PCM 40.41, NC+PCM 40.32, WC+PCM+EC 39.24, NC+PCM+EC 38.87 °C) are printed; the text (p.16-17) repeats 40.32 and 38.87 °C, so the pulse-only effect in nanofluid with PCM is -1.45 °C (R0048-p1). The mean flow during pulsing is not stated.",late check 20 Dec 2026 (late_point_checks.csv)
+R0048,critical_notes,"Not peer reviewed: SSRN preprint. The 3.44 °C gain combines nanofluid, PCM and pulsing against a water-only baseline, so it is not the pulsation effect, which Fig. 19 isolates (40.32 to 38.87 °C). The pulse is defined only loosely (time wavelength 6 s, peak 0.1 g/s): repetition period vs pulse width is unclear, and Fig. 3 is needed. A fixed 1 s time step gives about 6 steps per pulse, and there is no time-step study. The abstract says 1C discharge, while Sec. 2.6 says the study uses 3C. Secs. 3.1-3.3 give the inlet flow as 6 g/s against vm = 0.6 g/s elsewhere. Table 2 viscosities for kerosene (2.21 Pa·s) and glycol (3.39 Pa·s) are not physical, and the text mentions ethanol, which is not in the table. The vehicle-test validation 'corrects' temperature by dividing by a 0.8 'thermal efficiency' (Eq. 14), which has no physical meaning, and its error reaches 14.3%. 'Pumping power' is an energy in J. No validation of the unsteady flow.",late check 20 Dec 2026 (late_point_checks.csv)
+R0506,waveforms_studied,"direction swapped at intervals of 1800, 1200, 900 and 600 s (1200 s from the Fig. 11 legend; the Fig. 10 caption misprints 120 s); one full reversal cycle = 2 x interval",late check 20 Dec 2026 (late_point_checks.csv)
+R0506,critical_notes,"The reversal effect rests on a single number: the Tmax gap between two cells, ≤ 0.2 °C at 600 s (p.10), while the conclusion says 500 s and the Fig. 10 caption lists 120 s. No module-level ΔT, energy or pressure data are given for reversal, and unidirectional flow is drawn only as curves in Figs. 10-12. The coolant fluid and the solver are not named. No time-step study; the mesh study is shown only in a figure. Validation covers a cell in air, not the cooled module. Pressure drop and pumping power are not reported, and valve switching transients are not modelled. The abstract misreads Table 3: 15.12% is the Tmax rise with coolant temperature and 41.58% the TD reduction. The text cites TC = 23 °C (Table 3 gives 22 °C) and width 45 mm (Table 3 max is 40 mm). The base case reads 41.95 vs 41.98 °C. Table 1 labels 3.7 V as 'nominal capacity', and 2808 Ah is given for 18 series cells. The inlet mass flow changes with inlet size in the geometry study.",late check 20 Dec 2026 (late_point_checks.csv)
+R0506,categorical_corrections,"waveforms_studied: intervals between swaps of 1800, 1200, 900 and 600 s (1200 s is printed in the Fig. 11 legend; the 120 s of the Fig. 10 caption is a misprint); one full reversal cycle is twice the interval. method 'both' only covers cell-level HPPC and validation experiments; the module study is numerical.",late check 20 Dec 2026 (late_point_checks.csv)
+R0506,findings_correction,"The findings are faithful. main_findings says the benefit was 'more visible under a 3 C / 1 C fast-charge protocol'. The paper supports this only qualitatively, with a cross-section contour (Fig. 12). Figs. 10 and 12 draw unidirectional curves, but no value is given for them.",late check 20 Dec 2026 (late_point_checks.csv)
+R0131,pumping_comparison_basis,"Equal flow magnitude: square-wave reversal at constant speed against steady flow at a Reynolds number equal to the amplitude Ao (steady correlation, Eq. 3.18, p.74); not equal pumping power. Pumping enters only through a thermal efficiency index, Nu,avg*L/(f*H).",checker (p.74); same rule as the R0131 rows of coding_corrections.csv

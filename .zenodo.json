@@ -1,0 +1,32 @@
+{
+  "title": "Pulsating and intermittent coolant flow in liquid thermal management of batteries and electronics: systematic-review data and code",
+  "upload_type": "dataset",
+  "description": "<p>Data and code behind the systematic review 'Pulsating and intermittent coolant flow in liquid thermal management of batteries and electronics: a systematic review with quantitative synthesis and a critique of modelling practice'. Contents: the search log with every query string, date and count; title/abstract and full-text screening decisions with reasons (third-party abstract text removed); the extraction tables with a page or table locator for every stated value and an independent checker's verdict; the Womersley, Strouhal, amplitude-ratio and Reynolds-number inputs and the code that computes them; outcome and modelling-practice codes; the synthesis tallies; and the Python scripts that regenerate every count, table and figure of the paper. The agent prompts and output schemas used for screening support, extraction, checking and coding are included (see ai_use_log.md). Full texts and abstracts of the reviewed papers are not redistributed.</p><p>Code (scripts/, figures/scripts/): MIT License. Data and documentation: CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Lakshmipathi, Anantha Raman",
+      "affiliation": "Centre of Excellence in Computational Discovery, Department of Mechanical Engineering, Rajalakshmi Institute of Technology, Chennai, Tamil Nadu, India - 600124",
+      "orcid": "0000-0003-3465-286X"
+    },
+    {
+      "name": "Balakrishnan, Deepanraj",
+      "affiliation": "Department of Mechanical Engineering, Prince Mohammad Bin Fahd University, Al-Khobar 31952, Saudi Arabia",
+      "orcid": "0000-0001-8986-6692"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "systematic review",
+    "pulsating flow",
+    "immersion cooling",
+    "battery thermal management",
+    "electronics cooling",
+    "Womersley number",
+    "computational fluid dynamics",
+    "pumping energy"
+  ],
+  "language": "eng",
+  "notes": "Corresponding author: Anantha Raman Lakshmipathi (raman3366@gmail.com). Prepared for submission to Renewable and Sustainable Energy Reviews."
+}
